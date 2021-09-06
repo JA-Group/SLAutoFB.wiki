@@ -1,0 +1,45 @@
+* Full config.json
+  * license: รับจากผู้พัฒนา
+  * runUserParallel: จำนวนที่เปิดหน้าจอใช้งานพร้อมกัน
+  * runUserMin: จำนวนเวลานาที ที่ใช้งานต่อ user (ประมาณ)
+  * watchVdoSec: สุ่มจำนวนเวลาวินาทีมากที่สุด ที่หยุดดู vdo (ประมาณ) (เริ่มต้น 5 วินาที)
+  * closeWhenSuccess: ปิดตัวคุมเมื่อทำงานเสร็จ
+  * proxy: กำนหด proxy สำหรับใช้งานทุก user (ถ้ากำหนดจะใช้รายการนี้ก่อนเสมอ: over all)
+  * users: รายการข้อมูลผู้ใช้แต่ละ user {...},
+    * open: ใช้งาน user
+    * idOrUsernameOrEmail: id หรือ username หรือ email ของ user
+    * password: รหัสผ่านของ user
+    * id2FA: รหัส 2FA
+    * profileName: โฟเดอร์สำหรับเก็บข้อมูลของ google chrome (ถ้าไม่กรอกระบบจะใช้ชื่อเดียวกับ user)
+    * userAgent: สำหรับตั้งค่า userAgen
+    * proxy: กำนหด proxy สำหรับ user นี้ (ถ้ากำหนดด้านบนแล้ว ระบบจะใช้งานด้านบน)
+    * signIn: ลงชื่อเข้าใช้งานระบบ
+    * playFeedAndWatch: ดู feed และ vdo
+    * signOut: ลงชื่อออกจากระบบ
+    * closeWhenSuccess: ปิด chrome เมื่อทำงานเสร็จครบตามเวลา
+```json
+{
+	"license": "xxxx-xxxx-xxxx-xxxx",
+	"runUserParallel": 5,
+	"runUserMin": 15,
+	"watchVdoSec": 30,
+	"closeWhenSuccess": true,
+	"proxy": "127.0.0.1:8080",
+
+	"users": [
+		{
+			"open": true,
+			"idOrUsernameOrEmail": "username",
+			"password": "passw0rd",
+			"id2FA": "2fa 2fa 2fa 2fa 2fa",
+			"profileName": "directoryName",
+			"userAgent": "Mozilla/5.0 xx yy zz",
+			"proxy": "127.0.0.2:8080",
+			"signIn": true,
+			"playFeedAndWatch": true,
+			"signOut": false,
+			"closeWhenSuccess": true,
+		},
+	]
+}
+```
