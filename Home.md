@@ -1,5 +1,5 @@
 * Install
-  * [Mini Package](https://github.com/JA-Group/SLAutoFB/releases/tag/mini.202109262238)
+  * [Mini Package](https://github.com/JA-Group/SLAutoFB/releases/tag/mini.202109262238) [download](https://github.com/JA-Group/SLAutoFB/archive/refs/tags/mini.202109262238.zip)
   * [Full Package](https://github.com/JA-Group/SLAutoFB/releases)
 * Full config.json
   * license: รับจากผู้พัฒนา
