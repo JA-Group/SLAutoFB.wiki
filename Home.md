@@ -1,6 +1,7 @@
-* Install
-  * [Mini Package](https://github.com/JA-Group/SLAutoFB/releases/tag/mini.202109262238) [download](https://github.com/JA-Group/SLAutoFB/archive/refs/tags/mini.202109262238.zip)
+* Download
+  * [Mini Package](https://github.com/JA-Group/SLAutoFB/releases/tag/mini.202109262238) [[download](https://github.com/JA-Group/SLAutoFB/archive/refs/tags/mini.202109262238.zip)]
   * [Full Package](https://github.com/JA-Group/SLAutoFB/releases)
+
 * Full config.json
   * license: รับจากผู้พัฒนา
   * runUserParallel: จำนวนที่เปิดหน้าจอใช้งานพร้อมกัน
