@@ -1,5 +1,7 @@
 **SL AUto FB**
 
+* Envelopment
+  * [.NET Core 3.1: Run console apps](https://dotnet.microsoft.com/download/dotnet/3.1/runtime)
 * Download
   * [Mini Package](https://github.com/JA-Group/SLAutoFB/releases/tag/mini.202109262238) [[download](https://github.com/JA-Group/SLAutoFB/archive/refs/tags/mini.202109262238.zip)]
   * [Full Package](https://github.com/JA-Group/SLAutoFB/releases)
