@@ -12,7 +12,6 @@
   * runUserParallel: จำนวนที่เปิดหน้าจอใช้งานพร้อมกัน
   * runUserMin: จำนวนเวลานาที ที่ใช้งานต่อ user (ประมาณ)
   * watchVdoSec: สุ่มจำนวนเวลาวินาทีมากที่สุด ที่หยุดดู vdo (ประมาณ) (เริ่มต้น 5 วินาที)
-  * closeWhenSuccess: ปิดตัวคุมเมื่อทำงานเสร็จ
   * proxy: กำนหด proxy สำหรับใช้งานทุก user (ถ้ากำหนดจะใช้รายการนี้ก่อนเสมอ: over all)
   * users: รายการข้อมูลผู้ใช้แต่ละ user {...},
     * open: ใช้งาน user
@@ -32,7 +31,6 @@
 	"runUserParallel": 5,
 	"runUserMin": 15,
 	"watchVdoSec": 30,
-	"closeWhenSuccess": true,
 	"proxy": "127.0.0.1:8080",
 
 	"users": [
