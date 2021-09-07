@@ -27,6 +27,7 @@
     * closeWhenSuccess: ปิด chrome เมื่อทำงานเสร็จครบตามเวลา
 ```json
 {
+	"__comment": "example full",
 	"license": "xxxx-xxxx-xxxx-xxxx",
 	"runUserParallel": 5,
 	"runUserMin": 15,
@@ -46,6 +47,20 @@
 			"playFeedAndWatch": true,
 			"signOut": false,
 			"closeWhenSuccess": true,
+		},
+	]
+}
+```
+```json
+{
+	"__comment": "example minimal",
+	"license": "xxxx-xxxx-xxxx-xxxx",
+
+	"users": [
+		{
+			"idOrUsernameOrEmail": "username",
+			"password": "passw0rd",
+			"id2FA": "2fa 2fa 2fa 2fa 2fa",
 		},
 	]
 }
