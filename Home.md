@@ -75,6 +75,8 @@
 	"featureFollowPage": true,
 	"followPageNoPerRun": 4,
 
+	"featurePost": true,
+
 	"users": [
 		{
 			"open": true,
